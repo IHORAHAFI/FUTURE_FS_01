@@ -1,0 +1,32 @@
+{% extends 'employee/base.html' %}
+
+{% block content %}
+<div class="card-custom mb-4">
+    <h2 class="mb-3">Department List</h2>
+    <table class="table table-hover">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Department Name</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for dept in dep %}
+            <tr>
+                <td>{{ dept.id }}</td>
+                <td>{{ dept.dept_name }}</td>
+                <td>
+                    <a href="#" class="btn btn-warning btn-sm">Edit</a>
+                    <a href="#" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="3" class="text-center">No departments found.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}
