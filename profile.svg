@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Profile picture placeholder for IHORAHAFI Damascene</title>
+  <desc id="desc">A round profile placeholder with initials ID on dark background.</desc>
+  <rect width="200" height="200" rx="32" fill="#0f172a" />
+  <circle cx="100" cy="70" r="40" fill="#2563eb" />
+  <rect x="40" y="120" width="120" height="40" rx="20" fill="#1e293b" />
+  <text x="100" y="145" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="42" font-weight="700">ID</text>
+</svg>
