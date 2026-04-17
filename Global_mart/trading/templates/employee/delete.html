@@ -1,0 +1,20 @@
+{% extends "employee/base.html" %}
+{% block content %}
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-body text-center">
+            <h2 class="text-danger">Delete Employee</h2>
+            <p>Are you sure you want to delete <strong>{{ object.fist_name }} {{ object.las_name }}</strong>?</p>
+
+            <form method="POST">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-danger">Yes, Delete</button>
+                <a href="{% url 'employee_list' %}" class="btn btn-secondary">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+

@@ -1,0 +1,44 @@
+{% extends 'employee/base.html' %}
+
+{% block content %}
+<div class="d-flex justify-content-between mb-3">
+    <h2>Employee List</h2>
+    <a href="{% url 'employee_create' %}" class="btn btn-primary">Add Employee</a>
+</div>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>FIRST NAME</th>
+            <th>LAST NAME</th>
+            <th>Email</th>
+            <th>Tel</th>
+            <th>Photo</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th width="180">Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for emp in employees %}
+        <tr>
+            <td>{{emp.id}}</td>
+            <td>{{ emp.fist_name }} </td>
+            <td>{{ emp.las_name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.tel }}</td>
+            <td><img src="{{ emp.photos.url }}" width="60" height="60" class="rounded"></td>
+            <td>{{ emp.dept_name }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>
+                <a href="{% url 'employee_update' emp.pk %}" class="btn btn-sm btn-warning">Edit</a>
+                <a href="{% url 'employee_delete' emp.pk %}" class="btn btn-sm btn-danger">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+
+</table>
+{% endblock %}
