@@ -1,0 +1,131 @@
+/* Panels Styles */
+.activities-panel,
+.ai-recommendations {
+  background: linear-gradient(135deg, rgba(26, 35, 50, 0.6) 0%, rgba(45, 55, 72, 0.4) 100%);
+  border: 1px solid rgba(0, 212, 212, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.activities-panel {
+  margin-bottom: 20px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.panel-header h4 {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 600;
+  m: 0;
+}
+
+.recent-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.activities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.activity-item:hover {
+  background: rgba(0, 212, 212, 0.08);
+}
+
+.activity-icon {
+  font-size: 20px;
+}
+
+.activity-info {
+  flex: 1;
+}
+
+.activity-name {
+  font-size: 12px;
+  color: var(--text-secondary);
+  m: 0;
+  margin-bottom: 2px;
+}
+
+.activity-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  m: 0;
+}
+
+/* AI Recommendations */
+.recommendation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.recommendation-header h4 {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 600;
+  m: 0;
+}
+
+.recommendation-select {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  color: var(--text-primary);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recommendation-select:hover {
+  border-color: var(--purple);
+  background: rgba(168, 85, 247, 0.1);
+}
+
+.recommendation-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.1), rgba(0, 212, 212, 0.05));
+  border-radius: 8px;
+  text-align: center;
+  min-height: 150px;
+}
+
+.ai-icon {
+  font-size: 40px;
+  color: var(--purple);
+  opacity: 0.8;
+}
+
+.recommendation-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  m: 0;
+}
