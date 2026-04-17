@@ -1,0 +1,72 @@
+/* Charts Styles */
+.chart-container {
+  background: linear-gradient(135deg, rgba(26, 35, 50, 0.6) 0%, rgba(45, 55, 72, 0.4) 100%);
+  border: 1px solid rgba(0, 212, 212, 0.1);
+  border-radius: 12px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.chart-container h3 {
+  font-size: 16px;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.revenue-chart {
+  grid-column: 1 / -1;
+}
+
+.distribution-chart {
+  display: flex;
+  flex-direction: column;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(0, 212, 212, 0.1);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.legend-label {
+  color: var(--text-secondary);
+}
+
+.legend-label strong {
+  color: var(--text-primary);
+  margin-left: 3px;
+}
+
+/* Chart Tooltips */
+.recharts-tooltip {
+  background: var(--bg-dark) !important;
+  border: 1px solid var(--cyan) !important;
+  border-radius: 6px !important;
+}
+
+.recharts-tooltip-label {
+  color: var(--text-primary) !important;
+  font-weight: 600;
+}
+
+.recharts-tooltip-item {
+  color: var(--text-secondary) !important;
+  font-size: 13px;
+}
